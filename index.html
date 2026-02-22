@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артем Турык | Зубная улыбка ❤️</title>
+    <link rel="stylesheet" href="style/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Прелоадер -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="tooth-animation">
+                <i class="fas fa-tooth"></i>
+            </div>
+            <p>Артем Турык • 16 лет</p>
+        </div>
+    </div>
+
+    <!-- Музыкальная волна (декоративный элемент) -->
+    <div class="sound-wave">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Главный контейнер -->
+    <div class="main-wrapper">
+        <!-- Герой секция -->
+        <section class="hero-section">
+            <div class="hero-bg">
+                <div class="bg-shape shape-1"></div>
+                <div class="bg-shape shape-2"></div>
+                <div class="bg-shape shape-3"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-pulse"></span>
+                        Срочный сбор
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">Улыбка</span>
+                        <span class="title-line gradient-text">Артема Турык</span>
+                    </h1>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">16</div>
+                            <div class="stat-label">лет</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500 000</div>
+                            <div class="stat-label">нужно собрать</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" id="daysLeft">30</div>
+                            <div class="stat-label">дней осталось</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <div class="frame-decoration"></div>
+                        <!-- Фото Артема -->
+                    <div class="profile-placeholder" style="overflow: hidden; padding: 0;">
+                        <img src="img/image.png" alt="Артем Турык" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;">
+                        <div class="age-badge">16 лет</div>
+                        </div>
+                    </div>
+                </div>
+            
+            <div class="scroll-indicator">
+                <span>Листайте вниз</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Прогресс карточка -->
+                <div class="glass-card progress-card">
+                    <div class="progress-header">
+                        <h3>Прогресс сбора</h3>
+                        <div class="progress-badge">
+                            <i class="fas fa-fire"></i>
+                            <span id="dailyIncrease">+2 500 ₴ сегодня</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-numbers">
+                        <div class="current-amount">
+                            <span class="amount" id="currentAmount">275 000</span>
+                            <span class="currency">₴</span>
+                        </div>
+                        <div class="target-amount">
+                            из <span id="targetAmount">500 000</span> ₴
+                        </div>
+                    </div>
+                    
+                    <div class="progress-bar-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill" style="width: 55%">
+                                <div class="progress-glow"></div>
+                            </div>
+                        </div>
+                        <div class="progress-stats">
+                            <span class="percent" id="progressPercent">55%</span>
+                            <span class="remaining" id="remainingAmount">осталось 225 000 ₴</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-supporters">
+                        <div class="supporters-avatars">
+                            <div class="avatar-group">
+                                <div class="avatar-item"><span>МК</span></div>
+                                <div class="avatar-item"><span>АС</span></div>
+                                <div class="avatar-item"><span>ДК</span></div>
+                                <div class="avatar-item"><span>+42</span></div>
+                            </div>
+                        </div>
+                        <div class="supporters-text">
+                            <span>46 человек уже помогли</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- История Артема -->
+                <div class="glass-card story-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-heart"></i>
+                        История Артема
+                    </h3>
+                    
+                    <div class="story-content">
+                        <p class="story-highlight">
+                            Артему Турык 16 лет, и ему очень нужна наша помощь. После спортивной травмы 
+                            потребовалось сложное лечение зубов и имплантация.
+                        </p>
+                        
+                        <div class="story-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div class="detail-text">
+                                    <strong>Дата начала сбора:</strong>
+                                    <span>22 февраля 2026</span>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <div class="detail-text">
+                                    <strong>Осталось времени:</strong>
+                                    <span class="countdown-timer" id="countdownTimer">30 дней</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="expenses-breakdown">
+                            <h4>На что пойдут деньги:</h4>
+                            
+                            <div class="expense-item">
+                                <div class="expense-info">
+                                    <span>Имплантация 4 зубов</span>
+                                    <span class="expense-amount">280 000 ₴</span>
+                                </div>
+                                <div class="expense-bar">
+                                    <div class="expense-fill" style="width: 56%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="expense-item">
+                                <div class="expense-info">
+                                    <span>Хирургическое вмешательство</span>
+                                    <span class="expense-amount">120 000 ₴</span>
+                                </div>
+                                <div class="expense-bar">
+                                    <div class="expense-fill" style="width: 24%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="expense-item">
+                                <div class="expense-info">
+                                    <span>Лечение и реабилитация</span>
+                                    <span class="expense-amount">100 000 ₴</span>
+                                </div>
+                                <div class="expense-bar">
+                                    <div class="expense-fill" style="width: 20%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка оплаты -->
+                <div class="glass-card payment-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        Помочь Артему
+                    </h3>
+                    
+                    <!-- Выбор суммы -->
+                    <div class="amount-selector">
+                        <h4>Выберите сумму</h4>
+                        <div class="amount-buttons">
+                            <button class="amount-btn" data-amount="100">
+                                <span class="amount">100 ₴</span>
+                                <span class="amount-desc">Чай</span>
+                            </button>
+                            <button class="amount-btn" data-amount="500">
+                                <span class="amount">500 ₴</span>
+                                <span class="amount-desc">Обед</span>
+                            </button>
+                            <button class="amount-btn" data-amount="1000">
+                                <span class="amount">1 000 ₴</span>
+                                <span class="amount-desc">Ужин</span>
+                            </button>
+                            <button class="amount-btn" data-amount="5000">
+                                <span class="amount">5 000 ₴</span>
+                                <span class="amount-desc">Помощь</span>
+                            </button>
+                        </div>
+                        
+                        <div class="custom-amount">
+                            <label for="customAmount">Своя сумма</label>
+                            <div class="custom-input">
+                                <input type="number" id="customAmount" placeholder="Введите сумму">
+                                <span class="input-currency">₴</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Реквизиты карты (всегда видимы) -->
+                    <div class="card-details">
+                        <div class="card-details-header">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Реквизиты для перевода</span>
+                        </div>
+                        
+                        <div class="card-number-container">
+                            <div class="card-number">
+                                <span>5168</span>
+                                <span>7451</span>
+                                <span>7472</span>
+                                <span>3244</span>
+                            </div>
+                            <button class="copy-btn" onclick="copyToClipboard('5168745174723244', 'card')">
+                                <i class="fas fa-copy"></i>
+                                Копировать
+                            </button>
+                        </div>
+                        
+                        <div class="card-owner">
+                            <i class="fas fa-user"></i>
+                            <span>Турык Артем</span>
+                        </div>
+                        
+                        <div class="card-bank">
+                            <i class="fas fa-university"></i>
+                            <span>ПриватБанк</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Дополнительные способы оплаты -->
+                    <div class="alternative-payments">
+                        <h4>Другие способы</h4>
+                        
+                        <div class="payment-methods">
+                            <button class="payment-method" onclick="showCrypto()">
+                                <i class="fab fa-bitcoin"></i>
+                                <span>Криптовалюта</span>
+                            </button>
+                            <button class="payment-method" onclick="showPayPal()">
+                                <i class="fab fa-paypal"></i>
+                                <span>PayPal</span>
+                            </button>
+                            <button class="payment-method" onclick="showBankTransfer()">
+                                <i class="fas fa-building-columns"></i>
+                                <span>Банк. перевод</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Контейнер для дополнительных реквизитов -->
+                    <div class="additional-details" id="additionalDetails"></div>
+                </div>
+
+                <!-- Социальные сети и контакты -->
+                <div class="glass-card social-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-share-alt"></i>
+                        Поделиться и связаться
+                    </h3>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <div class="contact-text">
+                                <span>Написать в WhatsApp</span>
+                                <a href="https://wa.me/380501234567?text=Привет! Хочу помочь Артему" target="_blank">
+                                    +38 (050) 123-45-67
+                                </a>
+                            </div>
+                            <button class="contact-copy" onclick="copyToClipboard('+380501234567', 'whatsapp')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fab fa-telegram-plane"></i>
+                            <div class="contact-text">
+                                <span>Написать в Telegram</span>
+                                <a href="https://t.me/artem_turyk" target="_blank">
+                                    @artem_turyk
+                                </a>
+                            </div>
+                            <button class="contact-copy" onclick="copyToClipboard('@artem_turyk', 'telegram')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div class="contact-text">
+                                <span>Email</span>
+                                <a href="mailto:artem.fund@gmail.com">
+                                    artem.fund@gmail.com
+                                </a>
+                            </div>
+                            <button class="contact-copy" onclick="copyToClipboard('artem.fund@gmail.com', 'email')">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="share-buttons">
+                        <button class="share-btn facebook" onclick="shareFacebook()">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Facebook</span>
+                        </button>
+                        <button class="share-btn telegram" onclick="shareTelegram()">
+                            <i class="fab fa-telegram-plane"></i>
+                            <span>Telegram</span>
+                        </button>
+                        <button class="share-btn whatsapp" onclick="shareWhatsApp()">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </button>
+                        <button class="share-btn twitter" onclick="shareTwitter()">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Сообщение при пересылке -->
+                    <div class="forward-message">
+                        <div class="message-header">
+                            <i class="fas fa-message"></i>
+                            <span>Сообщение при пересылке:</span>
+                        </div>
+                        <div class="message-content" id="forwardMessage">
+                            🙏 Срочно нужна помощь! Артему Турык (16 лет) требуется 500 000 грн на лечение зубов. 
+                            Карта ПриватБанка: 5168 7451 7472 3244. Пожалуйста, помогите 🙏
+                        </div>
+                        <button class="copy-message-btn" onclick="copyForwardMessage()">
+                            <i class="fas fa-copy"></i>
+                            Копировать сообщение
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Последние донаты -->
+                <div class="glass-card donations-card">
+                    <h3 class="card-title">
+                        <i class="fas fa-history"></i>
+                        Последние донаты
+                    </h3>
+                    
+                    <div class="donations-list" id="donationsList">
+                        <!-- Динамически заполняется через JS -->
+                    </div>
+                    
+                    <button class="show-all-btn" onclick="showAllDonations()">
+                        Показать все донаты
+                    </button>
+                </div>
+
+                <!-- Блок благодарности -->
+                <div class="thanks-block">
+                    <div class="thanks-content">
+                        <i class="fas fa-heart"></i>
+                        <h3>Спасибо каждому, кто помогает!</h3>
+                        <p>Вместе мы подарим Артему красивую улыбку</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <div class="footer-logo">
+                            <i class="fas fa-tooth"></i>
+                            <span>Улыбка Артема</span>
+                        </div>
+                        <p>Сбор создан 22 февраля 2026 года</p>
+                        <p class="age-info">Артему Турык • 16 лет</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><i class="fab fa-whatsapp"></i> +38 (050) 123-45-67</li>
+                            <li><i class="fab fa-telegram"></i> @artem_turyk</li>
+                            <li><i class="fas fa-envelope"></i> artem.fund@gmail.com</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-badge">
+                        <div class="badge">
+                            <i class="fas fa-shield-heart"></i>
+                            <span>Проверенный сбор</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>© 2026 Помощь Артему Турык. Все средства идут на лечение.</p>
+                    <p class="small">Карта: 5168 7451 7472 3244 (ПриватБанк, Турык Артем)</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Уведомления -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <script src="script/main.js"></script>
+</body>
+</html>
